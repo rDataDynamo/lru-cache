@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LRU Cache Visualizer - Fancy UI</title>
+  <link rel="stylesheet" href="fancy.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">LRU Cache Visualizer</h1>
+
+    <div class="card">
+      <div class="input-row">
+        <div>
+          <label>Capacity</label>
+          <input id="f-cap" type="number" value="3" min="1" />
+        </div>
+        <div>
+          <label>Key</label>
+          <input id="f-key" type="text" />
+        </div>
+        <div>
+          <label>Value</label>
+          <input id="f-value" type="text" />
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn insert" id="insertBtn">Insert</button>
+        <button class="btn get" id="getBtn">Get</button>
+      </div>
+    </div>
+
+    <h2 class="subtitle">Cache State</h2>
+    <div id="f-display" class="cache-area"></div>
+  </div>
+
+  <script src="fancy.js"></script>
+</body>
+</html>

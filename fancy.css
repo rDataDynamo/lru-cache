@@ -1,0 +1,106 @@
+/* fancy.css */
+body {
+  background: linear-gradient(120deg, #4e54c8, #8f94fb);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.input-row label {
+  font-size: 14px;
+}
+
+input {
+  width: 140px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.btn-row {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn.insert {
+  background: #32e0c4;
+  color: #033;
+}
+
+.btn.get {
+  background: #ffb703;
+  color: #222;
+}
+
+.btn:hover {
+  transform: scale(1.04);
+}
+
+.cache-area {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cache-item {
+  padding: 14px 20px;
+  background: white;
+  color: #333;
+  border-radius: 8px;
+  font-size: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.3s;
+  opacity: 1;
+}
+
+.cache-item.new {
+  box-shadow: 0 0 20px #32e0c4;
+  transform: translateY(-4px);
+}
+
+.cache-item.evicted {
+  background: #ff4d6d;
+  color: white;
+  opacity: 0.9;
+}
